@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            display:grid;
+            grid-template-columns:repeat(2,1fr);
+            gap:5px;
+            height:100vh;
+        }
+        .header,.article,.TEXT1,.TEXT2,.MAIN,.FOOTER{
+            background-color:blue;
+        }
+        .header{
+            grid-column: 1/3;
+        }
+        .article{
+            grid-row: 2/4;
+        }
+        .MAIN{
+            grid-column: 1/3;
+        }
+        .FOOTER{
+            grid-column:1/3;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="header">HEADER</div>
+        <div class="article">ARTICLE</div>
+        <div class="TEXT1">TEXT1</div>
+        <div class="TEXT2">TEXT2</div>
+        <div class="MAIN">MAIN</div>
+        <div class="FOOTER">FOOTER</div>
+    </div>
+</body>
+</html>
